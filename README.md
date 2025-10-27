@@ -5,8 +5,21 @@
 <div align="center">
 <img src="https://i.imgur.com/w8tTOuT.png" title="source: imgur.com" /> 
 </div>
-<br/>
 
+<br />
+
+<div align="center">
+<img src="https://img.shields.io/github/languages/top/queren-alves/farmacia_spring?style=flat-square" />
+<img src="https://img.shields.io/github/repo-size/queren-alves/farmacia_spring?style=flat-square" />
+<img src="https://img.shields.io/github/languages/count/queren-alves/farmacia_spring?style=flat-square" />
+<img src="https://img.shields.io/github/last-commit/queren-alves/farmacia_spring?style=flat-square" />
+<img src="https://img.shields.io/github/issues/queren-alves/farmacia_spring?style=flat-square" />
+<img src="https://img.shields.io/github/issues-pr/queren-alves/farmacia_spring?style=flat-square" />
+<img src="https://img.shields.io/badge/status-construção-yellow" alt="Status: Em Construção">
+
+</div>
+
+<br />
 
 ## 1. Descrição
 
@@ -14,12 +27,13 @@
 
 A **Farmácia** é uma aplicação que permite que usuários cadastrem, editem e visualizem produtos relacionados a categorias variadas, de forma organizada e segura. Este projeto foi desenvolvido com fins educacionais, simulando uma aplicação real de blog para praticar conceitos de API REST com Java e Spring Boot.
 
-Entre os principais recursos que um blog pessoal oferece, destacam-se:
+Entre os principais recursos que uma farmácia oferece, destacam-se:
 
 1. Criação, edição e exclusão de produtos
 2. Associação de produtos a categorias específicas
 3. Cadastro e autenticação de usuários
-4. Visualização de prudutos por categoria 
+4. Visualização de produtos por categoria 
+5. Controle de acesso a operações sensíveis
 
 <br />
 
@@ -27,7 +41,7 @@ Entre os principais recursos que um blog pessoal oferece, destacam-se:
 
 <br />
 
-A API do Blog Pessoal foi desenvolvida utilizando **Java** e o **framework Spring**, seguindo os princípios da Arquitetura MVC e REST. Ela oferece endpoints para o gerenciamento dos recursos **Usuário**, **Produto** e **Categoria**.
+A API da Farmácia foi desenvolvida utilizando **Java** e o **framework Spring**, seguindo os princípios da Arquitetura MVC e REST. Ela oferece endpoints para o gerenciamento dos recursos **Usuário**, **Produto** e **Categoria**.
 
 <br />
 
